@@ -31,3 +31,13 @@ HEALTHY CEYLON APP - install guide
 
 5) පරණ file version එකේ data තියෙනවා නම්
    පරණ එකේ "Download backup", අලුත් app එකේ "Restore (replace all data)".
+
+6) 2026-12-11 අලුත් version එකේ වෙනස්කම්
+   - Buy tab එක අයින් කරලා, raw material ගැනීම Spend tab එකට දැම්මා (Spend > Raw material purchase).
+   - Pack tab එක Stock tab එක වුණා: Stock now table එක, packs හදන එක, සහ Blend (Masala Chai වගේ raw materials මිශ්‍ර කරලා හදන එක).
+   - Home dashboard එකේ Stock now, Stock value, Raw material bought එකතු වුණා.
+   - Products tab එකෙන් අලුත් product එකතු කරන්න, pack sizes වෙනස් කරන්න පුළුවන්.
+   - Print වෙනුවට PDF: Invoice එක සහ reports PDF එකක් විදියට Share / Save කරන්න පුළුවන් (WhatsApp, Files, Print).
+   - Invoice එක අලුත් design එකක්, bank details දාන්න field එකක් (Invoice header details ඇතුළේ).
+   - දවස් 7කට වඩා backup නැත්නම් Home එකේ මතක් කරනවා.
+   - පරණ data (sales, purchases, stock) ඒ විදියටම තියෙනවා. GitHub එකේ files replace කරන්න කලින් Home > Download backup කරගන්න.
